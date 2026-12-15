@@ -1,0 +1,8 @@
+# Direct package versions used by the published run (Python 3.13.6).
+numpy==2.5.5
+matplotlib==3.11.2
+pydantic==2.10.3
+pytest==8.3.4
+flake8==7.1.1
+black==24.10.0
+wheel==0.45.1

@@ -1,0 +1,9 @@
+{
+  "_note": "MITRE tactic is descriptive metadata only. It never modifies a prior or score.",
+  "inventory": {"group": "unlisted", "tactic": "Discovery"},
+  "catalog": {"group": "listed", "tactic": "Initial Access"},
+  "boundary": {"group": "listed", "tactic": "Privilege Escalation"},
+  "configuration": {"alpha": 1, "beta": 1, "tactic": "Discovery"},
+  "object": {"alpha": 1, "beta": 1, "tactic": "Collection"},
+  "policy": {"alpha": 1, "beta": 1, "tactic": "Credential Access"}
+}

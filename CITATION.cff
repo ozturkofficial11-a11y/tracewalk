@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "TraceWalk kullandığınız çalışmalarda lütfen yazılıma aşağıdaki bilgilerle atıf yapın."
+type: software
+title: TraceWalk
+version: "0.1.0"
+authors:
+  - given-names: Hidayet
+    family-names: Öztürk
+repository-code: "https://github.com/ozturkofficial11-a11y/tracewalk"
+license: MIT
+keywords:
+  - simulation
+  - graph algorithms
+  - decision policies
+  - reproducible research

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tracewalk-sim"
+version = "0.1.0"
+description = "Reproducible offline benchmarks for decision policies on synthetic attack graphs"
+authors = [{name = "Hidayet Öztürk"}]
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = ["numpy>=1.26,<3", "pydantic>=2.7,<3", "matplotlib>=3.8,<4"]
+
+[project.urls]
+Repository = "https://github.com/ozturkofficial11-a11y/tracewalk"
+Documentation = "https://github.com/ozturkofficial11-a11y/tracewalk/blob/main/README.md"
+Changelog = "https://github.com/ozturkofficial11-a11y/tracewalk/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "flake8>=7,<8", "black==24.10.0", "wheel>=0.43"]
+
+[project.scripts]
+tracewalk = "tracewalk.__main__:main"
+
+[tool.setuptools]
+packages = ["tracewalk"]
+
+[tool.setuptools.package-data]
+tracewalk = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

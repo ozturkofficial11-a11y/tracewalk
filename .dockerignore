@@ -1,0 +1,9 @@
+*
+!pyproject.toml
+!LICENSE
+!README.md
+!tracewalk/
+!tracewalk/**
+!lab/
+!lab/check.py
+!lab/Dockerfile

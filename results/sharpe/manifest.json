@@ -1,0 +1,33 @@
+{
+  "version": "0.1.0",
+  "system": "Darwin",
+  "release": "25.6.0",
+  "machine": "arm64",
+  "python": "3.13.6",
+  "libraries": {
+    "numpy": "2.5.5",
+    "pydantic": "2.10.3",
+    "matplotlib": "3.11.2"
+  },
+  "topologies": 5,
+  "inference": {
+    "unit": "topology_id",
+    "bootstrap": 10000,
+    "seed": 20261216
+  },
+  "config": {
+    "suite": "handmade",
+    "seeds": 128,
+    "limit": 24,
+    "k": 3,
+    "score": "sharpe",
+    "c": 1.0
+  },
+  "sha256": {
+    "runs.csv": "2e9195f7edc02995c0fd882a4a90556b58d825608856b288a664c1206c36715a",
+    "summary.csv": "1b652e7f05aae6b7672e096d112cf8e0e3fae75964e4e120f635431f82015550",
+    "table.md": "a5ffd9d9357840b7a24c1a3b9397711105550e7770e0ae4970ad203703f1b26a",
+    "comparison.png": "809117f977f57b2156bcfbaf3e74d912fb43c03df4182f50722a21eb7e96081c",
+    "contrasts.csv": "e104d579fddd9da54bc3baa04b9aa0e0cba55a9fd432407eb6d27decad6f2c92"
+  }
+}
